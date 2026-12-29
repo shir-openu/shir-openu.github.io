@@ -11,3 +11,4 @@ Disallow: /meta-tagging-showcase/meta-tagging-preprint_v19_SUMMARY-VIEW.pdf
 Disallow: /meta-tagging-showcase/preprints/meta-tagging-preprint_v20.pdf
 
 Sitemap: https://shir-openu.github.io/sitemap.xml
+Sitemap: https://shir-openu.github.io/PrimingToolbox/sitemap.xml
