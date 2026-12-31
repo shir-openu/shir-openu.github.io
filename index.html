@@ -211,9 +211,11 @@ body {
   }
 }
 </style>
+<link rel="stylesheet" href="intro/tour.css?v=1.0">
 </head>
 <body>
 
+<div class="page">
 <!-- PROFILE -->
 <div class="profile-section">
   <div class="profile-inner">
@@ -230,6 +232,7 @@ body {
         <a href="https://github.com/shir-openu" target="_blank">GitHub</a> &middot;
         <a href="https://orcid.org/0009-0000-2597-2824" target="_blank">ORCID</a> &middot;
         <a href="https://www.linkedin.com/in/shir-sivroni-51b335400" target="_blank">LinkedIn</a>
+        <button type="button" class="intro-again" id="replay-intro">Replay intro</button>
       </div>
     </div>
   </div>
@@ -239,91 +242,92 @@ body {
 <div class="projects-section">
   <div class="projects-grid">
 
-    <a class="project-card" href="ode/">
+    <a class="project-card" data-danit="card-ode" href="ode/">
       <div class="card-title">Differential Equations</div>
       <div class="card-desc">Interactive ODE tools: direction fields, differential operators, AI-powered equation solvers (single-stage and multi-step).</div>
       <div class="card-tags">Python, JavaScript, MathJax, Gemini API</div>
     </a>
 
-    <a class="project-card" href="ode-first-order/">
+    <a class="project-card" data-danit="card-first-order" href="ode-first-order/">
       <div class="card-title">First-Order ODE — Animated Explanations</div>
       <div class="card-desc">Animated lessons for first-order ODEs: isoclines and direction fields, initial value problems, envelopes, orthogonal families, singular solutions.</div>
       <div class="card-tags">HTML, CSS, MathJax, Animation, Math Education</div>
     </a>
 
-    <a class="project-card" href="hopfield/">
+    <a class="project-card" data-danit="card-hopfield" href="hopfield/">
       <div class="card-title">Hopfield Neural Networks</div>
       <div class="card-desc">Energy landscape visualization, 3-neuron animation, and full network implementation with interactive controls.</div>
       <div class="card-tags">JavaScript, Canvas, Neural Networks</div>
     </a>
 
-    <a class="project-card" href="https://diversity-tagger.vercel.app" target="_blank" rel="noopener noreferrer">
+    <a class="project-card" data-danit="card-diversity" href="https://diversity-tagger.vercel.app" target="_blank" rel="noopener noreferrer">
       <div class="card-title">DIVERSITY Tagger</div>
       <div class="card-desc">Guided annotation of diversity in NLP: tag passages, consult the method, and export your annotations.</div>
       <div class="card-tags">JavaScript, Claude API, Annotation, NLP</div>
     </a>
 
-    <a class="project-card" href="https://hasidic-stories-tagger.vercel.app" target="_blank" rel="noopener noreferrer">
+    <a class="project-card" data-danit="card-hasidic" href="https://hasidic-stories-tagger.vercel.app" target="_blank" rel="noopener noreferrer">
       <div class="card-title">Hasidic Stories Tagger</div>
       <div class="card-desc">Practice tagging Hasidic stories from the open Hasidigital corpus. Consult the method, freeze your choices and, where available, compare them with the project's recorded tags. Prototype.</div>
       <div class="card-tags">JavaScript, Claude API, Annotation, Digital Humanities</div>
     </a>
 
-    <a class="project-card" href="https://shir-openu.github.io/meta-tagging-platform-prototype/" target="_blank">
+    <a class="project-card" data-danit="card-meta-tagging" href="https://shir-openu.github.io/meta-tagging-platform-prototype/" target="_blank">
       <div class="card-title">Meta-Tagging Platform</div>
       <div class="card-desc">Build a corpus of papers, watch rival definitions of a concept re-rank against it, and check every score against the exact sentence it came from. Prototype.</div>
       <div class="card-tags">JavaScript, Verbatim Grounding, Corpus Analysis, Digital Humanities</div>
     </a>
 
-    <a class="project-card" href="https://shir-openu.github.io/uphill-topology-simulator/v1.12.1/" target="_blank" rel="noopener noreferrer">
+    <a class="project-card" data-danit="card-uphill" href="https://shir-openu.github.io/uphill-topology-simulator/v1.12.1/" target="_blank" rel="noopener noreferrer">
       <div class="card-title">Uphill Topology Explorer</div>
       <div class="card-desc">Choose a graph, select vertices, and compare their open neighbourhoods using colours and membership rings.</div>
       <div class="card-tags">Interactive Simulator, JavaScript, Mathematics</div>
     </a>
 
-    <a class="project-card" href="https://shir-openu.github.io/RES-QUILL/" target="_blank">
+    <a class="project-card" data-danit="card-res-quill" href="https://shir-openu.github.io/RES-QUILL/" target="_blank">
       <div class="card-title">Res-Quill — Statistical Reporting Validator</div>
       <div class="card-desc">Paste SPSS, jamovi or JASP output; it cross-checks t, df, p, effect size and interval, and refuses to write the report when they contradict. Work in progress.</div>
       <div class="card-tags">Flutter, Dart, Statistics, t-tests, Validation</div>
     </a>
 
-    <a class="project-card" href="https://shir-openu.github.io/PrimingToolbox/" target="_blank">
+    <a class="project-card" data-danit="card-priming" href="https://shir-openu.github.io/PrimingToolbox/" target="_blank">
       <div class="card-title">PrimingToolbox</div>
       <div class="card-desc">Browser-based experiment builder for cognitive priming research. Randomized trials, data collection, CSV export.</div>
       <div class="card-tags">JavaScript, Supabase, PptxGenJS, Experiment Design</div>
     </a>
 
-    <a class="project-card" href="publications/">
+    <a class="project-card" data-danit="card-publications" href="publications/">
       <div class="card-title">Scientific Publications</div>
       <div class="card-desc">Research in computational electrophysiology and applied mathematics. LaTeX typesetting samples.</div>
       <div class="card-tags">LaTeX, Research, Data Analysis</div>
     </a>
 
-    <a class="project-card" href="demos/">
+    <a class="project-card" data-danit="card-demos" href="demos/">
       <div class="card-title">Small Demos</div>
       <div class="card-desc">Math problem solver (equations, derivatives, integrals), descriptive statistics, regression and correlation analysis.</div>
       <div class="card-tags">JavaScript, Algebrite, math.js, Statistics</div>
     </a>
 
-    <a class="project-card" href="kids/">
+    <a class="project-card" data-danit="card-kids" href="kids/">
       <div class="card-title">Kids Math Games</div>
       <div class="card-desc">Educational geometry game for children: identify angles with interactive visual feedback.</div>
       <div class="card-tags">JavaScript, SVG, Education</div>
     </a>
 
-    <a class="project-card" href="https://shir-openu.github.io/real-time-conversational-realistic-avatar/" target="_blank" rel="noopener noreferrer">
+    <a class="project-card" data-danit="card-avatar" href="https://shir-openu.github.io/real-time-conversational-realistic-avatar/" target="_blank" rel="noopener noreferrer">
       <div class="card-title">Real-Time Conversational Realistic Avatar</div>
       <div class="card-desc">Talk live with Danit, a realistic 3D avatar. Speech recognition, voice and lip-sync run in your browser; answers by Claude. Best on desktop Chrome or Edge.</div>
       <div class="card-tags">JavaScript, three.js, WebGPU, Claude API</div>
     </a>
 
-    <a class="project-card" href="https://shir-openu.github.io/interactive-books-with-danit/" target="_blank" rel="noopener noreferrer">
+    <a class="project-card" data-danit="card-books" href="https://shir-openu.github.io/interactive-books-with-danit/" target="_blank" rel="noopener noreferrer">
       <div class="card-title">Interactive Books with Danit</div>
       <div class="card-desc">Aesop's fables as a comic book for grades 5-6. Danit, a 3D avatar, reads aloud and talks with the child. Best on desktop Chrome or Edge. Prototype.</div>
       <div class="card-tags">JavaScript, three.js, WebGPU, Education</div>
     </a>
 
   </div>
+</div>
 </div>
 
 <!-- FOOTER -->
@@ -343,5 +347,9 @@ body {
 
 <!-- page-load counter; GitHub publishes no analytics for Pages. Source: PRIMING_TOOLBOX/TOOLS/build_beacon.py -->
 <script src="https://shir-openu.github.io/beacon.js" defer></script>
+
+<!-- Danit shows the page and can be talked with. The page before that: https://github.com/shir-openu/shir-openu.github.io/blob/a1962ca/index.html -->
+<script src="intro/tour.js?v=1.0" defer></script>
+<script src="intro/danit.js?v=1.0" defer></script>
 </body>
 </html>
