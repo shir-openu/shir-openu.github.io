@@ -40,6 +40,11 @@ requests.
 Actively maintained. Individual project folders are at different stages — several are
 research prototypes rather than finished products, and each one says so on its own page.
 
+## Licence
+
+© Shir Sivroni. All rights reserved, unless the folder of a project says otherwise. That includes Danit, the
+talking guide: her figure, voice, films and everything that shows or moves her (`intro/`).
+
 ## Contact
 
 Shir Sivroni, PhD — [shirsivroni@gmail.com](mailto:shirsivroni@gmail.com) ·
