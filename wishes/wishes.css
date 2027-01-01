@@ -1,0 +1,27 @@
+/* The page of wishes, in the colours of the landing page. The names of the classes come from PrimingToolbox/js/community_fab.js */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: 'Segoe UI', Arial, sans-serif; background: #f5f6f8; color: #1a1a1a; line-height: 1.6; }
+main { max-width: 860px; margin: 0 auto; padding: 26px 20px 60px; }
+a { color: #0e76a8; } .back { margin: 0 0 18px; } .back a { text-decoration: none; font-weight: 600; } .back a:hover { text-decoration: underline; }
+h1 { font-size: 1.9em; line-height: 1.25; margin: 0; } .sub { color: #555; margin: 4px 0 0; font-size: 1.05em; }
+section { background: #fff; border: 1px solid #ddd; border-radius: 10px; padding: 20px 24px 22px; margin: 20px 0 0; }
+h2 { font-size: 1.15em; margin: 0 0 12px; }
+.cm-votes { display: flex; flex-wrap: wrap; gap: 10px; }
+.cm-vote { font: inherit; padding: 9px 16px; border-radius: 999px; cursor: pointer; color: #1a1a1a; background: #fff; border: 1px solid #0e76a8; }
+.cm-vote:hover, .cm-vote:focus-visible { background: #e8f3f9; } .cm-vote b { margin-left: 9px; color: #0e76a8; }
+.cm-vote.cm-mine { background: #0e76a8; color: #fff; cursor: default; } .cm-vote.cm-mine b { color: #fff; }
+.fb-picks { display: flex; flex-wrap: wrap; gap: 8px; }
+.fb-picks label { position: relative; cursor: pointer; } .fb-picks input { position: absolute; opacity: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; }
+.fb-picks span { display: block; padding: 7px 14px; border: 1px solid #b9c2cb; border-radius: 999px; background: #fff; }
+.fb-picks input:checked + span { background: #0e76a8; border-color: #0e76a8; color: #fff; } .fb-picks input:focus-visible + span { outline: 2px solid #0e76a8; outline-offset: 2px; }
+.cm-ask { margin: 12px 0 6px; color: #555; }
+.cm-write textarea { width: 100%; font: inherit; color: #1a1a1a; background: #fff; border: 1px solid #b9c2cb; border-radius: 8px; padding: 10px 12px; margin: 12px 0 2px; } .cm-write textarea:focus { outline: 2px solid #0e76a8; border-color: #0e76a8; }
+.cm-trap { position: absolute !important; left: -9999px !important; width: 1px !important; height: 1px !important; }
+.fb-note { color: #6e6e6e; font-size: .92em; margin: 12px 0; } .fb-state { color: #0b6b2e; margin: 8px 0 0; min-height: 1.6em; }
+.fb-end { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; } .fb-end .fb-state { margin: 0; }
+.btn { font: inherit; font-weight: 600; padding: 10px 26px; border: 0; border-radius: 8px; background: #0e76a8; color: #fff; cursor: pointer; } .btn:hover { background: #0a5f88; } .btn:disabled { opacity: .6; cursor: default; }
+.cm-one { border-top: 1px solid #e5e5e5; padding: 14px 0 10px; } .cm-one:first-child { border-top: 0; padding-top: 0; }
+.cm-head { color: #6e6e6e; font-size: .88em; margin: 0 0 3px; } .cm-text { white-space: pre-wrap; overflow-wrap: anywhere; margin: 0 0 6px; }
+.cm-answer { border-left: 3px solid #0e76a8; padding: 2px 0 2px 14px; margin: 8px 0 8px 6px; } .cm-waits .cm-text { color: #555; }
+.cm-do { display: flex; gap: 18px; margin: 2px 0 0; } .cm-do button { background: none; border: 0; padding: 0; font: inherit; font-size: .92em; color: #0e76a8; text-decoration: underline; cursor: pointer; } .cm-do button:disabled { color: #767676; text-decoration: none; }
+@media (max-width: 560px) { section { padding: 16px 16px 18px; } h1 { font-size: 1.6em; } }

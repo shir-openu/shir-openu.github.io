@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What would help you? | Shir Sivroni</title>
+<meta name="description" content="Vote for what comes next on this site, or ask for something new. No account, no names.">
+<meta name="author" content="Dr. Shir Sivroni">
+<link rel="canonical" href="https://shir-openu.github.io/wishes/">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="wishes.css?v=1.0">
+</head>
+<body>
+<main>
+  <p class="back"><a href="../">&larr; All projects</a></p>
+  <h1>What would help you?</h1>
+  <p class="sub">Vote, or ask for something new. No account, no names.</p>
+  <div id="wishes"></div>
+  <p class="fb-note">Something private? <a href="/PrimingToolbox/feedback.html?from=wishes">Write only to me</a>. <a href="/PrimingToolbox/what-is-saved.html">What is saved</a></p>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="/PrimingToolbox/js/core_fab.js"></script>
+<script src="/PrimingToolbox/js/community_fab.js"></script>
+<script>
+  PTA.initSupabase();
+  Community.build(document.getElementById('wishes'), {
+    where: 'wishes',
+    data: 'wishes.json',
+    votes: { ask: 'What should come next?', list: ['More solved exercises', 'Statistics, step by step', 'Linear algebra, step by step', 'Logic and proofs', 'Experiments for a class', 'Questionnaires', 'Lesson plans', 'A tutor to talk to'] },
+    about: [['new', 'Something new'], ['better', 'Something here that could be better'], ['question', 'A question']],
+    write: 'Ask for something',
+    empty: 'Nobody has asked yet. Be the first.'
+  });
+</script>
+<script src="https://shir-openu.github.io/beacon.js" defer></script>
+</body>
+</html>
